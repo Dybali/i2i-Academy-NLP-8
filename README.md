@@ -32,5 +32,3 @@ python nlp_sentiment_analysis.py
 
 ```
 
-Notlar
-- Eğer isterseniz, bana uzak depo URL'sini verirseniz veya benim için git komutlarını çalıştırmamı onaylarsanız, sizin yerinize `git init` / `git add` / `git commit` ve `git push` adımlarını çalıştırabilirim. Ancak kimlik bilgilerinizi (kullanıcı/parola veya PAT) paylaşmayın; VS Code ortamınızda zaten oturum açtıysanız otomatik olarak çalışabilir.
